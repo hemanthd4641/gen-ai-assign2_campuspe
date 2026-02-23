@@ -28,33 +28,19 @@ PROGRAMS COMPLETED
 
 SPECIAL INSTRUCTIONS FOLLOWED
 
-- All programs were tested with multiple inputs.
-- Meaningful and descriptive variable names were used.
-- Comments were added throughout the code for clarity.
-- Edge cases and invalid inputs were handled using try-except blocks.
-- Menu-driven systems were implemented where required.
-- Proper formatting and clean code structure were maintained.
+All programs were tested with multiple inputs.
+Meaningful and descriptive variable names were used.
+Comments were added throughout the code for clarity.
+Edge cases and invalid inputs were handled using try-except blocks.
+Proper formatting and clean code structure were maintained.
 
 
 CHALLENGES FACED
 
 1. Implementing efficient prime number logic using square root method.
-2. Designing menu-based systems with proper loop control.
-3. Handling edge cases like division by zero and negative inputs.
-4. Creating modular function-based programs for advanced questions.
-5. Implementing dictionary-based word frequency analysis.
+2.Handling edge cases like division by zero and negative inputs.
+3. Implementing dictionary-based word frequency analysis.
 
-
-LEARNING OUTCOME
-
-- Improved understanding of loops and conditionals.
-- Learned modular programming using functions.
-- Practiced exception handling and input validation.
-- Strengthened logic-building and problem-solving skills.
-- Gained confidence in writing structured Python programs.
-
-
-SUBMISSION DETAILS
 
 All programs are written in Python 3.
 All outputs were verified before submission.
